@@ -45,6 +45,7 @@
 | [0917-reverse-only-letters](https://github.com/Sudiksha1024/Leetcode/tree/master/0917-reverse-only-letters) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Sudiksha1024/Leetcode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [3794-reverse-string-prefix](https://github.com/Sudiksha1024/Leetcode/tree/master/3794-reverse-string-prefix) |
+| [3813-vowel-consonant-score](https://github.com/Sudiksha1024/Leetcode/tree/master/3813-vowel-consonant-score) |
 | [3856-trim-trailing-vowels](https://github.com/Sudiksha1024/Leetcode/tree/master/3856-trim-trailing-vowels) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Sudiksha1024/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search
@@ -112,4 +113,8 @@
 |  |
 | ------- |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Sudiksha1024/Leetcode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+## Simulation
+|  |
+| ------- |
+| [3813-vowel-consonant-score](https://github.com/Sudiksha1024/Leetcode/tree/master/3813-vowel-consonant-score) |
 <!---LeetCode Topics End-->
