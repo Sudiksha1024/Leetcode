@@ -8,6 +8,7 @@
 | [0011-container-with-most-water](https://github.com/Sudiksha1024/Leetcode/tree/master/0011-container-with-most-water) |
 | [0027-remove-element](https://github.com/Sudiksha1024/Leetcode/tree/master/0027-remove-element) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Sudiksha1024/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0035-search-insert-position](https://github.com/Sudiksha1024/Leetcode/tree/master/0035-search-insert-position) |
 | [0217-contains-duplicate](https://github.com/Sudiksha1024/Leetcode/tree/master/0217-contains-duplicate) |
 ## Hash Table
 |  |
@@ -41,6 +42,7 @@
 |  |
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Sudiksha1024/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0035-search-insert-position](https://github.com/Sudiksha1024/Leetcode/tree/master/0035-search-insert-position) |
 ## Sorting
 |  |
 | ------- |
