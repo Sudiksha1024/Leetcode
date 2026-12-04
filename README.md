@@ -44,6 +44,7 @@
 | [0345-reverse-vowels-of-a-string](https://github.com/Sudiksha1024/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0917-reverse-only-letters](https://github.com/Sudiksha1024/Leetcode/tree/master/0917-reverse-only-letters) |
 | [3794-reverse-string-prefix](https://github.com/Sudiksha1024/Leetcode/tree/master/3794-reverse-string-prefix) |
+| [3856-trim-trailing-vowels](https://github.com/Sudiksha1024/Leetcode/tree/master/3856-trim-trailing-vowels) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Sudiksha1024/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search
 |  |
