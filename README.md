@@ -19,6 +19,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Sudiksha1024/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/Sudiksha1024/Leetcode/tree/master/0011-container-with-most-water) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/Sudiksha1024/Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0027-remove-element](https://github.com/Sudiksha1024/Leetcode/tree/master/0027-remove-element) |
 | [0151-reverse-words-in-a-string](https://github.com/Sudiksha1024/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Sudiksha1024/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
@@ -43,6 +44,7 @@
 ## Linked List
 |  |
 | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/Sudiksha1024/Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0206-reverse-linked-list](https://github.com/Sudiksha1024/Leetcode/tree/master/0206-reverse-linked-list) |
 ## Recursion
 |  |
