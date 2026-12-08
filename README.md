@@ -81,6 +81,7 @@
 | ------- |
 | [0009-palindrome-number](https://github.com/Sudiksha1024/Leetcode/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/Sudiksha1024/Leetcode/tree/master/0066-plus-one) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Sudiksha1024/Leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Greedy
 |  |
 | ------- |
@@ -117,4 +118,8 @@
 |  |
 | ------- |
 | [3813-vowel-consonant-score](https://github.com/Sudiksha1024/Leetcode/tree/master/3813-vowel-consonant-score) |
+## Bit Manipulation
+|  |
+| ------- |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Sudiksha1024/Leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 <!---LeetCode Topics End-->
